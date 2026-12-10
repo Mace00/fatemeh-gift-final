@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080e1c">
+    <meta name="description" content="A little moment of joy, made with care.">
+
+    <title>Fatemeh | A Little Moment of Joy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+    <div class="fireflies" id="fireflies"></div>
+    <div class="rain" id="rain"></div>
+    <div class="heart-container" id="heartContainer"></div>
+
+    <main class="container">
+
+        <div class="moon">☾</div>
+
+        <p class="subtitle">A LITTLE MOMENT OF JOY</p>
+
+        <h1>برای فاطمه</h1>
+
+        <p class="intro">
+            بعضی لحظه‌ها ارزش ثبت شدن دارن...
+            <br>
+            و بعضی آرزوها ارزش گفتن.
+        </p>
+
+        <!-- ساعت و تاریخ -->
+        <section class="clock-box">
+            <div id="clock">00:00:00</div>
+            <div id="date"></div>
+        </section>
+
+        <!-- پاکت نامه اول -->
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter">
+
+                <div class="letter-content">
+
+                    <h2>یک یادداشت کوچک ✨</h2>
+
+                    <p>
+                        فاطمه،
+                        <br>
+                        این صفحه قرار نیست حرف عجیب‌وغریبی بزنه؛
+                        فقط خواستم چیزی متفاوت و کوچیک بسازم،
+                        با چند کلمه، چند ستاره و کمی موسیقی.
+                        <br>
+                        گاهی یک یادداشت ساده، خودش به‌اندازه کافی قشنگه.
+                    </p>
+
+                    <p>
+                        بین این همه صفحه و پنجره‌ی اینترنت،
+                        این یکی چند دقیقه فقط برای تماشای جزئیاتشه.
+                    </p>
+
+                    <p>
+                        مراقب خودت باش و زودتر خوب شو.
+                    </p>
+
+                    <p class="signature">
+                        با مهر و بهترین آرزوها،
+                        <br>
+                        حسین
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+
+        </div>
+
+        <button id="openBtn">
+            باز کردن هدیه ✨
+        </button>
+
+        <!-- جعبه یادداشت‌ها -->
+        <section class="feature-section" id="memorySection">
+
+            <div class="section-heading">
+                <span>✧</span>
+                <h2>چیزهایی که شاید ندانی...</h2>
+                <p>چند یادداشت کوتاه؛ هر کدام را که خواستی باز کن</p>
+            </div>
+
+            <div class="memory-grid">
+
+                <button class="memory-card" data-memory="0">
+                    <span>☀</span>
+                    <strong>یک لبخند ساده</strong>
+                    <small>گاهی همین کافی‌ست</small>
+                </button>
+
+                <button class="memory-card" data-memory="1">
+                    <span>✦</span>
+                    <strong>خاطره‌ی بازی</strong>
+                    <small>فراتر از نتیجه‌ی مسابقه</small>
+                </button>
+
+                <button class="memory-card" data-memory="2">
+                    <span>♡</span>
+                    <strong>مهربونی</strong>
+                    <small>چیزی که در خاطر می‌ماند</small>
+                </button>
+
+                <button class="memory-card" data-memory="3">
+                    <span>✉</span>
+                    <strong>یک حرف ناگفته</strong>
+                    <small>چند کلمه‌ی ساده</small>
+                </button>
+
+                <button class="memory-card" data-memory="4">
+                    <span>☾</span>
+                    <strong>یک یادگاری کوچک</strong>
+                    <small>برای یک لحظه‌ی دلنشین</small>
+                </button>
+
+            </div>
+
+            <div class="memory-result" id="memoryResult">
+                <span id="memoryIcon">✦</span>
+                <p id="memoryText"></p>
+            </div>
+
+        </section>
+
+        <!-- بخش شعر -->
+        <section class="feature-section poem-section" id="poemSection">
+
+            <div class="section-heading">
+                <span>✧</span>
+                <h2>چند خط، برای یک نفر</h2>
+                <p>شعری کوتاه؛ مصرع به مصرع</p>
+            </div>
+
+            <div class="poem-card" id="poemCard">
+
+                <div class="poem-mark">❝</div>
+
+                <div class="poem-lines" id="poemLines">
+                    <p>نه هر کسی به سادگی در یاد می‌ماند</p>
+                    <p>نه هر حضوری چنین در دل جا می‌ماند</p>
+                    <p>بعضی آدم‌ها بی‌آنکه خود بدانند</p>
+                    <p>در گوشه‌ای از قلب، عزیز می‌مانند</p>
+                </div>
+
+                <button id="poemBtn" class="poem-button">
+                    خواندن شعر ✨
+                </button>
+
+                <p class="poem-credit">— چند خط از این یادگاری</p>
+
+            </div>
+
+        </section>
+
+        <!-- جمله‌های تصادفی -->
+        <section class="feature-section wish-section">
+
+            <div class="section-heading">
+                <span>✧</span>
+                <h2>یک ستاره، یک جمله</h2>
+                <p>هر بار یک جمله‌ی متفاوت و کوتاه</p>
+            </div>
+
+            <button class="wish-star" id="wishBtn" aria-label="نمایش آرزو">
+                ✦
+            </button>
+
+            <div class="wish-result" id="wishResult">
+                برای دیدن یک جمله، روی ستاره بزن...
+            </div>
+
+        </section>
+
+        <!-- پیام پایانی -->
+        <section class="surprise-section" id="surpriseSection">
+
+            <button id="surpriseBtn">
+                یک پیام دیگه هم هست... ✨
+            </button>
+
+            <div class="surprise-message" id="surpriseMessage">
+
+                <div class="surprise-star">✦</div>
+
+                <h2>پشت این صفحه</h2>
+
+                <p>
+                    این هدیه از چند تکه‌ی ساده ساخته شده:
+                    کمی کدنویسی، چند خط نوشته،
+                    و زمانی که با حوصله براش گذاشتم.
+                    همین؛ یک یادگاری کوچک، بدون هیچ انتظار یا جوابی.
+                </p>
+
+                <p class="final-signature">
+                    همیشه به شادی و موفقیتت،
+                    <br>
+                    حسین ❤️
+                </p>
+
+                <button class="heart-btn" id="heartBtn" aria-label="نمایش انیمیشن قلب">
+                    نمایش انیمیشن ♡
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- نامه دوم مخفی -->
+        <section class="feature-section secret-section">
+
+            <div class="section-heading">
+                <span>✧</span>
+                <h2>یک نامه دیگر...</h2>
+                <p>شاید هنوز یک چیز کوچک باقی مونده باشه</p>
+            </div>
+
+            <div class="secret-box">
+
+                <div class="secret-icon">✉</div>
+
+                <input
+                    type="text"
+                    id="secretPassword"
+                    placeholder="رمز نامه را وارد کن"
+                    autocomplete="off"
+                >
+
+                <button id="secretBtn">
+                    باز کردن نامه
+                </button>
+
+                <p class="secret-error" id="secretError"></p>
+
+                <div class="secret-letter" id="secretLetter">
+
+                    <h3>چند خط که پشت ستاره‌ها پنهان بود... ✨</h3>
+
+                    <p>
+                        فاطمه...
+                        <br><br>
+
+                        خب، بالاخره رسیدی به این قسمت! 😄
+                        <br><br>
+
+                        راستش نمی‌دونم از کجا شروع کنم، ولی می‌خوام چندتا چیز رو اینجا برات بنویسم.
+                        <br><br>
+
+                        ساختن این سایت برای من فقط کدنویسی و کنار هم گذاشتن چندتا تصویر و افکت نبود.
+                        از انتخاب رنگ‌ها و ستاره‌ها گرفته تا صدای بارون و نوشته‌ها،
+                        سعی کردم برای هر قسمت یه فکری بکنم تا در نهایت یه چیز متفاوت از آب دربیاد.
+                        <br><br>
+
+                        بعضی وقت‌ها همین اتفاق‌های کوچیک بیشتر توی ذهن آدم می‌مونن؛
+                        مثلاً چند دست بازی، یه شوخی وسط مسابقه یا یه گفت‌وگوی معمولی.
+                        شاید از نظر بقیه اتفاق خاصی نباشن،
+                        ولی من بعضی از این لحظه‌ها رو هنوز خوب به یاد دارم.
+                        <br><br>
+
+                        یه چیز دیگه هم اینکه تولدت حدود یه ماه پیش بود
+                        و من اون موقع نتونستم برات کادویی بگیرم.
+                        بعدش با خودم فکر کردم چه چیزی بهتر از اینکه یه هدیه رو خودم از صفر بسازم؟
+                        این شد که این سایت کم‌کم شکل گرفت؛
+                        با کلی کد، چندتا ستاره و البته کمی دردسر! 😄
+                        <br><br>
+
+                        خلاصه اینکه اینم هدیه‌ی تولد با کمی تأخیر؛
+                        یه یادگاری کوچیک که از اول تا آخرش رو خودم ساختم.
+                        <br><br>
+
+                        مراقب خودت باش فاطمه.
+                        <br><br>
+
+                        امیدوارم روزهای قشنگی پیش روت باشه.
+                    </p>
+
+                    <p class="signature">
+                        — حسین
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- موسیقی -->
+        <div class="music-box">
+
+            <span class="music-icon">♫</span>
+
+            <p>یک لحظه آرامش</p>
+
+            <p class="music-description">
+                صدای باران و یک ملودی آرام برای تو
+            </p>
+
+            <button id="musicBtn">
+                پخش موسیقی ♫
+            </button>
+
+        </div>
+
+        <footer>
+            Made with care by Hossein
+            <br>
+            <span>2026 • A small gift</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
